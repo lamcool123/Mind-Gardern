@@ -1,0 +1,8 @@
+{
+  "name": "MindGarden",
+  "description": "An AI-powered academic and emotional ecosystem for students. Track academic trends, detect burnout risk, and nurture your digital garden through consistent learning and self-reflection.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
